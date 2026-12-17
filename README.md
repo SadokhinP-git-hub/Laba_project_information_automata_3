@@ -1,0 +1,1 @@
+# Laba_project_information_automata_3
